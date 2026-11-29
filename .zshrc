@@ -32,7 +32,7 @@ alias sync-all="sudo emaint -a sync"
 alias update-all="sudo emerge -uDN @world"
 alias clean-all="sudo emerge -c"
 alias rebuild-all="sudo emerge -e @world"
-#export ALL_PROXY="http://127.0.0.1:7890"
+HISTORY_IGNORE="(clear|ls|cd|cd *|rm|rm *)"
 source <(fzf --zsh)
 # Added by `rbenv init` on 2026年 06月 28日 星期日 23:37:49 CST
 source <(~/.rbenv/bin/rbenv init - --no-rehash zsh)

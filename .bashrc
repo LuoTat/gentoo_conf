@@ -14,10 +14,11 @@ if [[ $- != *i* ]] ; then
 	return
 fi
 
+
 # Put your fun stuff here.
 alias ls="eza -al  --icons"
 alias sync-all="sudo emaint -a sync"
 alias update-all="sudo emerge -uDN @world"
 alias clean-all="sudo emerge -c"
 alias rebuild-all="sudo emerge -e @world"
-# export ALL_PROXY="http://127.0.0.1:7890"
+HISTIGNORE="clear:ls:cd:cd *:rm:rm *"
