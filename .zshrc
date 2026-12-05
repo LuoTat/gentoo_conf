@@ -34,5 +34,3 @@ alias clean-all="sudo emerge -c"
 alias rebuild-all="sudo emerge -e @world"
 HISTORY_IGNORE="(clear|ls|cd|cd *|rm|rm *)"
 source <(fzf --zsh)
-# Added by `rbenv init` on 2026年 06月 28日 星期日 23:37:49 CST
-source <(~/.rbenv/bin/rbenv init - --no-rehash zsh)
