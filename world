@@ -12,6 +12,7 @@ app-shells/fzf
 app-shells/gentoo-zsh-completions
 app-shells/zsh
 dev-java/openjdk
+dev-lang/rust
 dev-lang/zig
 dev-libs/rocm-opencl-runtime
 dev-python/uv
