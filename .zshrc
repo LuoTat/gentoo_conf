@@ -27,7 +27,7 @@ bindkey -e
 # zsh-newuser-install end
 
 # LuoTat
-alias ls="eza -al --icons"
+alias ls="eza -abl --icons"
 alias sync-all="sudo emaint -a sync"
 alias update-all="sudo emerge -uDN @world"
 alias clean-all="sudo emerge -c"
