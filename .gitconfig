@@ -3,5 +3,4 @@
     email = LuoTat.s@gmail.com
 
 [core]
-    eol = lf
     autocrlf = input
