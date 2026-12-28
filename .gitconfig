@@ -4,3 +4,9 @@
 
 [core]
     autocrlf = input
+
+[clone]
+    recurseSubmodules = true
+
+[submodule]
+    recurse = true
