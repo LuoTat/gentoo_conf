@@ -1,12 +1,9 @@
 [user]
     name = LuoTat
     email = LuoTat.s@gmail.com
-
 [core]
     autocrlf = input
-
 [clone]
     recurseSubmodules = true
-
 [submodule]
     recurse = true
